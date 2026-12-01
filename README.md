@@ -9,11 +9,11 @@ _
 
 ## Как развернуть и запустить
 
-1. Склонируйте репозиторий:
+1. Склонируйте репозиторий в папку lab_mood:
 
    git clone <https://github.com/juunaarrr/mood-tracker>
    
-   cd lab_mood
+   cd <ваш путь> до lab_mood
 
 3. Убедитесь, что Docker Desktop запущен (статус «Engine running»).
 3.Запустите приложение в контейнере:
