@@ -12,9 +12,10 @@ _
 1. Склонируйте репозиторий:
 
    git clone <https://github.com/juunaarrr/mood-tracker>
+   
    cd lab_mood
 
-2. Убедитесь, что Docker Desktop запущен (статус «Engine running»).
+3. Убедитесь, что Docker Desktop запущен (статус «Engine running»).
 3.Запустите приложение в контейнере:
 
 Windows (PowerShell):
